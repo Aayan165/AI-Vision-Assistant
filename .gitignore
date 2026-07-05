@@ -17,3 +17,6 @@ output/
 # OS files
 .DS_Store
 Thumbs.db
+
+# YOLO model
+*.pt
