@@ -6,7 +6,6 @@ __pycache__/
 *.pyc
 
 # VS Code
-.vscode/
 
 # YOLO generated files
 runs/
@@ -20,3 +19,5 @@ Thumbs.db
 
 # YOLO model
 *.pt
+config.bat
+node_modules
