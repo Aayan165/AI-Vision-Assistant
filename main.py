@@ -1,3 +1,4 @@
+import utils.session
 import cv2
 
 from object_detector import detect_objects
