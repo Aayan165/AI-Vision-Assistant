@@ -19,5 +19,3 @@ Thumbs.db
 
 # YOLO model
 *.pt
-config.bat
-node_modules
